@@ -1,3 +1,7 @@
+# Beta Sign Up Form Spec
+
+## Using `dashboard.identex.co` to make `identex.co` dynamic
+
 Request Type: `POST` (form `method=`)  
 Submit: `https://dashboard.identex.co/beta/signup` (form `action=`)  
 Redirecting To: `https://identex.co/beta/thankyou` (new thank you page)  
